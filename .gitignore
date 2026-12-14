@@ -1,0 +1,10 @@
+target/
+*.tar.gz
+*.exe
+*.db
+*.sqlite*
+.env
+logs/
+*.log
+.idea/
+.vscode/

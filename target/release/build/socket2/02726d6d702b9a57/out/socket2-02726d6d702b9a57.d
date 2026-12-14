@@ -1,0 +1,11 @@
+D:\xax-a2y2-bot\target\release\build\socket2/02726d6d702b9a57\out\socket2-02726d6d702b9a57.d: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockaddr.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\socket.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockref.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sys\windows.rs
+
+D:\xax-a2y2-bot\target\release\build\socket2/02726d6d702b9a57\out\libsocket2-02726d6d702b9a57.rlib: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockaddr.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\socket.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockref.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sys\windows.rs
+
+D:\xax-a2y2-bot\target\release\build\socket2/02726d6d702b9a57\out\libsocket2-02726d6d702b9a57.rmeta: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockaddr.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\socket.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockref.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sys\windows.rs
+
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\lib.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockaddr.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\socket.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sockref.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\socket2-0.6.7\src\sys\windows.rs:

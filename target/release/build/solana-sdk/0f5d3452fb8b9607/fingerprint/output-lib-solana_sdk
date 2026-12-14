@@ -1,0 +1,1 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["assert_matches","base64","num_derive","num_traits","qualifier_attr","solana_frozen_abi","solana_logger"]}

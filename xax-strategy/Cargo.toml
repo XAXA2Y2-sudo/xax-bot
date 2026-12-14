@@ -1,0 +1,22 @@
+[package]
+name = "xax-strategy"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+xax-bot-core = { path = "../xax-bot-core" }
+xax-pumpfun-client = { path = "../xax-pumpfun-client" }
+anyhow.workspace = true
+solana-sdk.workspace = true
+solana-client.workspace = true
+solana-account-decoder.workspace = true
+solana-banks-client.workspace = true
+tokio.workspace = true
+chrono.workspace = true
+tokio-stream.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+url.workspace = true
+base64.workspace = true
+regex.workspace = true

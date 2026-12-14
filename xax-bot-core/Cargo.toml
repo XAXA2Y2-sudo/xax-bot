@@ -1,0 +1,15 @@
+[package]
+name = "xax-bot-core"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+solana-sdk.workspace = true
+solana-client.workspace = true
+solana-account-decoder.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+uuid = { version = "1.11", features = ["v4", "serde"] }

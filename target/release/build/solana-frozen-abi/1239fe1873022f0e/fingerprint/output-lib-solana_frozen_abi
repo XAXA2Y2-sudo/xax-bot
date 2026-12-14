@@ -1,0 +1,1 @@
+{"$message_type":"unused_extern","lint_level":"force-warn","unused_extern_names":["block_buffer","bs58","bv","either","generic_array","im","lazy_static","log","memmap2","serde","serde_bytes","serde_derive","sha2","solana_frozen_abi_macro","subtle","thiserror"]}

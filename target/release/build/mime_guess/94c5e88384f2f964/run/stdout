@@ -1,0 +1,1 @@
+cargo:rustc-env=MIME_TYPES_GENERATED_PATH=D:\xax-a2y2-bot\target\release\build\mime_guess/94c5e88384f2f964\out\mime_types_generated.rs

@@ -1,0 +1,11 @@
+D:\xax-a2y2-bot\target\release\build\ascii/f3626e0038623b53\out\ascii-f3626e0038623b53.d: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_char.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_str.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_string.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\free_functions.rs
+
+D:\xax-a2y2-bot\target\release\build\ascii/f3626e0038623b53\out\libascii-f3626e0038623b53.rlib: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_char.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_str.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_string.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\free_functions.rs
+
+D:\xax-a2y2-bot\target\release\build\ascii/f3626e0038623b53\out\libascii-f3626e0038623b53.rmeta: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_char.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_str.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_string.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\free_functions.rs
+
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\lib.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_char.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_str.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\ascii_string.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\ascii-0.9.3\src\free_functions.rs:

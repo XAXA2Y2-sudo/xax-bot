@@ -1,0 +1,11 @@
+D:\xax-a2y2-bot\target\release\build\rpassword/6e350f92933c930e\out\rpassword-6e350f92933c930e.d: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\config.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\feedback.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\windows.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\utf8.rs
+
+D:\xax-a2y2-bot\target\release\build\rpassword/6e350f92933c930e\out\librpassword-6e350f92933c930e.rlib: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\config.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\feedback.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\windows.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\utf8.rs
+
+D:\xax-a2y2-bot\target\release\build\rpassword/6e350f92933c930e\out\librpassword-6e350f92933c930e.rmeta: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\config.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\feedback.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\windows.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\utf8.rs
+
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\lib.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\config.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\feedback.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\windows.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\rpassword-7.5.5\src\utf8.rs:

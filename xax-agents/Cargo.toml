@@ -1,0 +1,22 @@
+[package]
+name = "xax-agents"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+xax-core = { path = "../xax-core" }
+xax-memory = { path = "../xax-memory" }
+xax-learning = { path = "../xax-learning" }
+anyhow.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+dashmap.workspace = true
+parking_lot.workspace = true
+tokio-util.workspace = true
+futures.workspace = true
+rand.workspace = true
+rand_distr.workspace = true

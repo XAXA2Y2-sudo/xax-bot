@@ -1,0 +1,10 @@
+D:\xax-a2y2-bot\target\release\build\compression-core/0c576cc6bab8ab0c\out\compression_core-0c576cc6bab8ab0c.d: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs
+
+D:\xax-a2y2-bot\target\release\build\compression-core/0c576cc6bab8ab0c\out\libcompression_core-0c576cc6bab8ab0c.rlib: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs
+
+D:\xax-a2y2-bot\target\release\build\compression-core/0c576cc6bab8ab0c\out\libcompression_core-0c576cc6bab8ab0c.rmeta: C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs
+
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\lib.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\level.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\unshared.rs:
+C:\Users\alm-m\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\compression-core-0.4.34\src\util.rs:

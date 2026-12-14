@@ -1,0 +1,137 @@
+[package]
+name = "xax-a2y2-bot"
+version = "1.0.0"
+edition = "2021"
+
+[[bin]]
+name = "xax-bot"
+path = "src/main.rs"
+
+[dependencies]
+# Core
+anyhow = "1.0"
+tokio = { version = "1", features = ["full", "macros", "rt-multi-thread"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.11", features = ["v4", "serde", "fast-rng"] }
+chrono = { version = "0.4", features = ["serde"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+thiserror = "1.0"
+
+# Solana - USE 1.16 TO AVOID ALL BUGS
+solana-sdk = "1.16"
+solana-client = "1.16"
+solana-transaction-status = "1.16"
+solana-account-decoder = "1.16"
+spl-token = "4.0"
+# spl-associated-token-account removed - pulls in spl-token-2022 -> rsa -> zeroize conflict
+bs58 = "0.5"
+base64 = "0.22"
+
+# Web - use native-tls instead of rustls-tls to avoid rustls/zeroize conflict
+axum = { version = "0.7", features = ["ws", "macros", "json", "multipart"] }
+axum-core = "0.3"
+tower-http = { version = "0.5", features = ["cors", "fs", "trace"] }
+tower = "0.4"
+tokio-tungstenite = { version = "0.21", features = ["native-tls"] }
+tungstenite = { version = "0.24", features = ["native-tls"] }
+hyper = { version = "1", features = ["full"] }
+http-body = "1"
+http-body-util = "0.1"
+hyper-util = { version = "0.1", features = ["full"] }
+
+# Database - sqlite ONLY, use sqlx 0.6 to avoid sqlx-mysql/rsa/zeroize conflict
+sqlx = { version = "0.6", default-features = false, features = ["runtime-tokio-rustls", "sqlite", "chrono", "uuid", "json"] }
+
+# ML/RL
+ndarray = "0.15"
+rand = { version = "0.8", features = ["small_rng"] }
+rand_distr = "0.4"
+bincode = "1.3"
+
+# Utils
+dashmap = "5.5"
+parking_lot = "0.12"
+tokio-util = { version = "0.7", features = ["full"] }
+futures = "0.3"
+url = "2"
+reqwest = { version = "0.12", features = ["json", "stream", "native-tls"] }
+hex = "0.4"
+lru = "0.10"
+arc-swap = "1.6"
+crossbeam = "0.8"
+once_cell = "1.19"
+
+# Metrics
+metrics = "0.21"
+metrics-exporter-prometheus = "0.12"
+
+# Rust Embed for assets
+rust-embed = "8"
+# Pin zeroize to EXACT version 1.3.0 to avoid curve25519-dalek <1.4 conflict with rsa 0.9
+zeroize = "=1.3.0"
+
+[workspace]
+members = [
+    "xax-core",
+    "xax-agents",
+    "xax-memory",
+    "xax-learning",
+    "xax-execution",
+    "xax-pumpfun",
+    "xax-risk",
+    "xax-cluster"
+]
+resolver = "2"
+
+[workspace.package]
+version = "1.0.0"
+edition = "2021"
+
+[workspace.dependencies]
+anyhow = "1.0"
+tokio = { version = "1", features = ["full", "macros", "rt-multi-thread"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+uuid = { version = "1.11", features = ["v4", "serde", "fast-rng"] }
+chrono = { version = "0.4", features = ["serde"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+thiserror = "1.0"
+# SOLANA 1.16 - AVOIDS ALL BUGS
+solana-sdk = "1.16"
+solana-client = "1.16"
+solana-transaction-status = "1.16"
+solana-account-decoder = "1.16"
+spl-token = "4.0"
+# spl-associated-token-account removed - pulls in spl-token-2022 -> rsa -> zeroize conflict
+bs58 = "0.5"
+base64 = "0.22"
+axum = { version = "0.7", features = ["ws", "macros", "json", "multipart"] }
+axum-core = "0.3"
+tower-http = { version = "0.5", features = ["cors", "fs", "trace"] }
+tower = "0.4"
+tokio-tungstenite = { version = "0.21", features = ["native-tls"] }
+tungstenite = { version = "0.24", features = ["native-tls"] }
+sqlx = { version = "0.6", default-features = false, features = ["runtime-tokio-rustls", "sqlite", "chrono", "uuid", "json"] }
+ndarray = "0.15"
+rand = { version = "0.8", features = ["small_rng"] }
+rand_distr = "0.4"
+bincode = "1.3"
+dashmap = "5.5"
+parking_lot = "0.12"
+tokio-util = { version = "0.7", features = ["full"] }
+futures = "0.3"
+url = "2"
+reqwest = { version = "0.12", features = ["json", "stream", "native-tls"] }
+hex = "0.4"
+lru = "0.10"
+arc-swap = "1.6"
+crossbeam = "0.8"
+once_cell = "1.19"
+metrics = "0.21"
+metrics-exporter-prometheus = "0.12"
+rust-embed = "8"
+# Pin zeroize to EXACT version 1.3.0 to avoid curve25519-dalek <1.4 conflict with rsa 0.9
+zeroize = "=1.3.0"

@@ -1,0 +1,4 @@
+fn main() {
+    println!("Hello!");
+    simple_bot::run();
+}

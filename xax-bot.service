@@ -1,0 +1,18 @@
+[Unit]
+Description=X2Y2 Autonomous Trading Bot
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/opt/xax-bot
+ExecStart=/opt/xax-bot/target/release/xax-bot --web --config /etc/xax-bot/config.yaml --rpc-url http://127.0.0.1:8899 --rpc-ws http://127.0.0.1:8900
+Restart=always
+RestartSec=10
+Environment=XAX_RPC_URL=https://api.mainnet-beta.solana.com
+Environment=XAX_WS_URL=wss://api.mainnet-beta.solana.com
+Environment=XAX_WEB_PORT=8080
+Environment=XAX_DB_URL=sqlite:///opt/xax-bot/xax.db?mode=rwc
+
+[Install]
+WantedBy=multi-user.target

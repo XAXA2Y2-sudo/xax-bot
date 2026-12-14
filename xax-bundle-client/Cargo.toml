@@ -1,0 +1,22 @@
+[package]
+name = "xax-bundle-client"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+xax-bot-core = { path = "../xax-bot-core" }
+anyhow.workspace = true
+solana-sdk.workspace = true
+solana-client.workspace = true
+solana-account-decoder.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+base64.workspace = true
+bs58.workspace = true
+tracing.workspace = true
+tokio.workspace = true
+chrono.workspace = true
+url.workspace = true
+hex.workspace = true
+uuid = { version = "1.11", features = ["v4", "serde"] }
