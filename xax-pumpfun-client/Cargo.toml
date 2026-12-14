@@ -1,0 +1,21 @@
+[package]
+name = "xax-pumpfun-client"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+xax-bot-core = { path = "../xax-bot-core" }
+anyhow.workspace = true
+solana-sdk.workspace = true
+solana-client.workspace = true
+solana-account-decoder.workspace = true
+base64.workspace = true
+bs58.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true
+serde.workspace = true
+chrono.workspace = true
+tracing.workspace = true
+tokio = { workspace = true, features = ["full"] }
+url.workspace = true
+bincode.workspace = true

@@ -1,0 +1,20 @@
+[package]
+name = "xax-cluster"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+xax-core = { path = "../xax-core" }
+xax-memory = { path = "../xax-memory" }
+anyhow = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+dashmap = { workspace = true }
+parking_lot = { workspace = true }
+tokio-util = { workspace = true }
+futures = { workspace = true }
+reqwest = { workspace = true }
+tracing = { workspace = true }

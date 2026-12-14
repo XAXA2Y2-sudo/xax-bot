@@ -1,0 +1,23 @@
+[package]
+name = "xax-pumpfun"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+xax-core = { path = "../xax-core" }
+xax-execution = { path = "../xax-execution" }
+anyhow.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+solana-sdk.workspace = true
+solana-client.workspace = true
+spl-token.workspace = true
+bs58.workspace = true
+base64.workspace = true
+dashmap.workspace = true
+parking_lot.workspace = true
+reqwest.workspace = true
+tracing.workspace = true

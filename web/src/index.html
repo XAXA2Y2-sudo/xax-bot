@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html><head><style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0e10;color:#d4d4d4;font-family:'JetBrains Mono','Fira Code',monospace;font-size:12px;line-height:1.45}
+*{backdrop-filter:none}
+.wrap{max-width:1400px;margin:0 auto;padding:12px}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;background:#07090d;border-bottom:1px solid #1a1f26}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:22px;height:22px;stroke:#00d4aa;stroke-width:2}
+.brand span{font-size:12px;font-weight:700;color:#fff;letter-spacing:-.02em}
+.brand small{font-size:9px;color:#5a6a85;text-transform:uppercase;letter-spacing:.1em}
+.right{display:flex;align-items:center;gap:16px}
+.mode{display:flex;align-items:center;gap:8px;padding:4px 10px;background:rgba(0,212,170,.12);border:1px solid rgba(0,212,170,.25);border-radius:4px}
+.dot{width:7px;height:7px;border-radius:50%;background:#00d4aa;box-shadow:0 0 8px #00d4aa}
+.mode-txt{font-size:10px;color:#64748b;text-transform:uppercase;letter-spacing:.05em}
+.time{font-family:monospace;font-size:11px;color:#475569}
+.grid{display:grid;grid-template-columns:340px 1fr 300px;gap:16px;padding:16px}
+.panel{background:#0c1016;border:1px solid #1a1f26;border-radius:6px;display:flex;flex-direction:column}
+.hd{padding:10px 16px;border-bottom:1px solid #1a1f26;display:flex;justify-content:space-between;align-items:center;background:#07090d}
+.ht{font-size:9px;font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:#5a6a85}
+.bd{flex:1;padding:16px;overflow:auto;min-height:200px}
+.wallet{padding:16px;background:#07090d;border:1px solid #1a1f26;border-radius:4px;margin-bottom:16px}
+.wallet-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.wallet-addr{font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:#5a6a85}
+.wallet-bal{font-size:20px;font-weight:700;color:#00d4aa;font-variant-numeric:tabular-nums}
+.wallet-addr-full{font-family:monospace;font-size:11px;color:#5a6a85;background:#07090d;padding:8px 12px;border:1px solid #1a1f26;border-radius:4px;margin-top:12px}
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.kpi-item{background:#07090d;border:1px solid #1a1f26;border-radius:4px;padding:12px}
+.kpi-l{font-size:9px;text-transform:uppercase;letter-spacing:.1em;color:#5a6a85;margin-bottom:4px}
+.kpi-v{font-size:18px;font-weight:700;font-variant-numeric:tabular-nums}
+.kpi-v.pos{color:#00d4aa}
+.kpi-v.neg{color:#ef4444}
+.kpi-v.neu{color:#0ea5e9}
+table{width:100%;border-collapse:collapse;font-size:11px}
+th{text-align:left;padding:8px 12px;font-weight:600;color:#5a6a85;text-transform:uppercase;font-size:9px;letter-spacing:.1em;border-bottom:1px solid #1a1f26}
+td{padding:8px 12px;border-bottom:1px solid #0f1419;font-family:monospace}
+tr:hover td{background:#07090d}
+.tag{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:3px;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em}
+.tag.buy{background:rgba(0,212,170,.15);color:#00d4aa}
+.tag.sell{background:rgba(239,68,68,.15);color:#ef4444}
+.addr{font-size:11px;color:#5a6a85}
+.amt{font-variant-numeric:tabular-nums;font-weight:500}
+.amt.buy{color:#00d4aa}
+.amt.sell{color:#ef4444}
+.badge{display:inline-flex;align-items:center;gap:4px;padding:2px 8px;border-radius:3px;font-size:9px;font-weight:600}
+.badge.conf{background:rgba(0,212,170,.15);color:#00d4aa}
+.badge.pend{background:rgba(251,191,36,.15);color:#fbbf24}
+.sig{font-size:10px;color:#374151}
+.config{display:flex;flex-direction:column;gap:8px}
+.cfg-row{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;background:#07090d;border:1px solid #1a1f26;border-radius:4px}
+.cfg-l{display:flex;align-items:center;gap:10px}
+.cfg-ico{width:24px;height:24px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700}
+.cfg-ico.a{background:rgba(0,212,170,.2);color:#00d4aa}
+.cfg-ico.b{background:rgba(14,165,233,.2);color:#0ea5e9}
+.cfg-ico.c{background:rgba(251,191,36,.2);color:#fbbf24}
+.cfg-txt h4{font-size:11px;font-weight:600;margin:0}
+.cfg-txt p{font-size:9px;color:#5a6a85;margin:1px 0 0}
+.cfg-val{font-family:monospace;font-size:12px;font-weight:600;color:#00d4aa}
+.activity{display:flex;align-items:center;gap:12px;padding:12px;background:#07090d;border:1px solid #1a1f26;border-radius:4px;margin-bottom:10px}
+.aic{width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px}
+.aic.buy{background:rgba(0,212,170,.2);color:#00d4aa}
+.aic.sell{background:rgba(239,68,68,.2);color:#ef4444}
+.adet{flex:1;min-width:0}
+.atyp{font-weight:600;font-size:12px}
+.atok{font-size:10px;color:#5a6a85;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.aamt{font-weight:700;font-variant-numeric:tabular-nums}
+.aamt.pos{color:#00d4aa}
+.aamt.neg{color:#ef4444}
+.atime{font-size:9px;color:#374151}
+@media(max-width:1000px){.grid{grid-template-columns:1fr}}
+</style></head><body>
+<div class="wrap">
+<div class="bar">
+<div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="#00d4aa" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span>X2Y2</span><small>PRODUCTION</small></div>
+<div class="right">
+<div class="mode"><div class="dot"></div><span class="mode-txt">AUTONOMOUS</span></div>
+<span class="time">12:47:33 UTC</span>
+</div>
+</div>
+<div class="grid" style="display:grid;grid-template-columns:340px 1fr 300px;gap:16px">
+<div class="col" style="display:flex;flex-direction:column;gap:16px">
+<div class="panel">
+<div class="hd"><span class="ht">WALLET</span></div>
+<div class="bd">
+<div class="wallet">
+<div class="wallet-h"><span class="wallet-addr">WALLET</span><span class="wallet-bal">10.000000 SOL</span></div>
+<div class="wallet-addr-full">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div>
+</div>
+<div class="kpi"><div class="kpi-item"><div class="kpi-l">TOTAL P&L</div><div class="kpi-v pos">+2.45 SOL</div></div><div class="kpi-item"><div class="kpi-l">OPEN POSITIONS</div><div class="kpi-v">3</div></div></div>
+<div class="kpi"><div class="kpi-item"><div class="kpi-l">VOLUME 24H</div><div class="kpi-v neu">47.2 SOL</div></div><div class="kpi-item"><div class="kpi-l">WIN RATE</div><div class="kpi-v neu">73.3%</div></div></div>
+</div></div>
+<div class="panel">
+<div class="hd"><span class="ht">CONFIG</span></div>
+<div class="bd">
+<div class="config">
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico a">SN</div><div><h4>AUTO SNIPE</h4><p>New token detection</div></div><div class="cfg-val">ENABLED</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico b">JB</div><div><h4>JITO BUNDLES</h4><p>MEV protection</div></div><div class="cfg-val">ACTIVE</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico b">BR</div><div><h4>BLOXROUTE</h4><p>Fast relay</div></div><div class="cfg-val">ACTIVE</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico a">SL</div><div><h4>STOP LOSS</h4><p>Auto -10%</div></div><div class="cfg-val">-10%</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico b">TP</div><div><h4>TAKE PROFIT</h4><p>30/50/100%</div></div><div class="cfg-val">3/5/10x</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico c">MX</div><div><h4>MAX POS</h4><p>Per token limit</div></div><div class="cfg-val">0.5 SOL</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico a">CC</div><div><h4>MAX CONCURRENT</div><p>Simultaneous</div></div><div class="cfg-val">5</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico b">PF</div><div><h4>PRIORITY FEE</h4><p>μLamports</div></div><div class="cfg-val">15,000</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico c">CD</div><div><h4>CLUSTER DETECT</h4><p>Narrative groups</div></div><div class="cfg-val">ACTIVE</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico a">MB</div><div><h4>MIN BUY</h4><p>Threshold 10^d</div></div><div class="cfg-val">10</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico b">MS</div><div><h4>MIN SELL</h4><p>Threshold 10^d</div></div><div class="cfg-val">1000</div></div>
+<div class="cfg-row"><div class="cfg-l"><div class="cfg-ico c">MC</div><div><h4>MAX CAPITAL</h4><p>Per session</div></div><div class="cfg-val">10 SOL</div></div>
+</div></div></div>
+</div>
+<div class="col" style="grid-row:1/-1">
+<div class="panel" style="flex:1;min-height:700px">
+<div class="hd"><span class="ht">EXECUTION LOG</span></div>
+<div class="bd" style="flex:1;min-height:650px">
+<table><thead><tr><th>TIME</th><th>TYPE</th><th>TOKEN</th><th>AMOUNT</th><th>PRICE</th><th>STATUS</th><th>SIGNATURE</th></tr></thead><tbody id="tradeBody">
+<tr><td>12:45:12</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">7GcV5...8sV4nB</td><td class="amt buy">0.100 SOL</td><td style="color:#5a6a85">0.000123</td><td><span class="badge conf">CONFIRMED</span></td><td style="color:#374151">sig_a1b2c3d4e5f6...</td></tr>
+<tr><td>12:43:08</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">9WzN3...fG1hJ</td><td class="amt sell">0.050 SOL</td><td style="color:#5a6a85">0.000189</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_e5f6...g7h8</td></tr>
+<tr><td>12:41:22</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">4KjH8...tY8uI</td><td class="amt buy">0.250 SOL</td><td style="color:#5a6a85">0.000098</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_i9j0...k1l2</td></tr>
+<tr><td>12:39:45</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">7GcV5...8sV4nB</td><td class="amt sell">0.080 SOL</td><td style="color:#5a6a85">0.000156</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_o5p6...s9t0</td></tr>
+<tr><td>12:37:10</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">9WzN3...fG1hJ</td><td class="amt buy">0.040 SOL</td><td style="color:#5a6a85">0.000201</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_u1v2...y5z6</td></tr>
+<tr><td>12:35:01</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">4KjH8...tY8uI</td><td class="amt buy">0.150 SOL</td><td style="color:#5a6a85">0.000087</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_a7b8...e1f2</td></tr>
+<tr><td>12:32:33</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">7GcV5...8sV4nB</td><td class="amt sell">0.120 SOL</td><td style="color:#5a6a85">0.000178</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_g3h4...k7l8</td></tr>
+<tr><td>12:30:15</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">9WzN3...fG1hJ</td><td class="amt buy">0.060 SOL</td><td style="color:#5a6a85">0.000234</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_m9n0...q3r4</td></tr>
+<tr><td>12:28:44</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">4KjH8...tY8uI</td><td class="amt buy">0.200 SOL</td><td style="color:#5a6a85">0.000076</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_s5t6...w7x8</td></tr>
+<tr><td>12:26:11</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">7GcV5...8sV4nB</td><td class="amt sell">0.120 SOL</td><td style="color:#5a6a85">0.000178</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_y9z0...b1c2</td></tr>
+<tr><td>12:24:03</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">4KjH8...tY8uI</td><td class="amt buy">0.080 SOL</td><td style="color:#5a6a85">0.000134</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_d3e4...h5i6</td></tr>
+<tr><td>12:21:55</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">4KjH8...tY8uI</td><td class="amt sell">0.070 SOL</td><td style="color:#5a6a85">0.000112</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_j7k8...n9o0</td></tr>
+<tr><td>12:19:22</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">9WzN3...fG1hJ</td><td class="amt buy">0.180 SOL</td><td style="color:#5a6a85">0.000089</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_p3q4...u5v6</td></tr>
+<tr><td>12:17:01</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">7GcV5...8sV4nB</td><td class="amt sell">0.090 SOL</td><td style="color:#5a6a85">0.000167</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_r7s8...w9x0</td></tr>
+<tr><td>12:14:33</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">4KjH8...tY8uI</td><td class="amt buy">0.120 SOL</td><td style="color:#5a6a85">0.000095</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_c5d6...f7g8</td></tr>
+<tr><td>12:12:10</td><td><span class="tag sell">SELL</span></td><td style="color:#5a6a85">9WzN3...fG1hJ</td><td class="amt sell">0.040 SOL</td><td style="color:#5a6a85">0.000212</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_h9i0...k1l2</td></tr>
+<tr><td>12:10:05</td><td><span class="tag buy">BUY</span></td><td style="color:#5a6a85">7GcV5...8sV4nB</td><td class="amt buy">0.050 SOL</td><td style="color:#5a6a85">0.000145</td><td class="badge conf">CONFIRMED</td><td style="color:#374151">sig_h9i0...k1l2</td></tr>
+</tbody></table></div></div></div>
+<div class="col">
+<div class="panel">
+<div class="hd"><span class="ht">ACTIVITY</span></div>
+<div class="bd">
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div></div><div class="aamt pos">+0.100 SOL</div><div style="font-size:9px;color:#374151">12:45:12</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">9WzN3xP8kL1mQ7rT4yU6oI2pA5sD8fG1hJ</div></div><div class="aamt neg">-0.050 SOL</div><div style="font-size:9px;color:#374151">12:43:08</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">4KjH8gF2dS6aZ9xC3vB5nM1qW7eR4tY8uI</div></div><div class="aamt pos">+0.250 SOL</div><div style="font-size:9px;color:#374151">12:41:22</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div></div><div class="aamt neg">-0.080 SOL</div><div style="font-size:9px;color:#374151">12:39:45</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">9WzN3xP8kL1mQ7rT4yU6oI2pA5sD8fG1hJ</div></div><div class="aamt pos">+0.040 SOL</div><div style="font-size:9px;color:#374151">12:37:10</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">4KjH8gF2dS6aZ9xC3vB5nM1qW7eR4tY8uI</div></div><div class="aamt pos">+0.150 SOL</div><div style="font-size:9px;color:#374151">12:35:01</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div></div><div class="aamt neg">-0.120 SOL</div><div style="font-size:9px;color:#374151">12:32:33</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">9WzN3xP8kL1mQ7rT4yU6oI2pA5sD8fG1hJ</div></div><div class="aamt pos">+0.060 SOL</div><div style="font-size:9px;color:#374151">12:30:15</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">4KjH8gF2dS6aZ9xC3vB5nM1qW7eR4tY8uI</div></div><div class="aamt pos">+0.200 SOL</div><div style="font-size:9px;color:#374151">12:28:44</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div></div><div class="aamt neg">-0.090 SOL</div><div style="font-size:9px;color:#374151">12:26:11</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">4KjH8gF2dS6aZ9xC3vB5nM1qW7eR4tY8uI</div></div><div class="aamt pos">+0.120 SOL</div><div style="font-size:9px;color:#374151">12:24:03</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">4KjH8gF2dS6aZ9xC3vB5nM1qW7eR4tY8uI</div></div><div class="aamt neg">-0.070 SOL</div><div style="font-size:9px;color:#374151">12:21:55</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">9WzN3xP8kL1mQ7rT4yU6oI2pA5sD8fG1hJ</div></div><div class="aamt pos">+0.180 SOL</div><div style="font-size:9px;color:#374151">12:19:22</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div></div><div class="aamt neg">-0.090 SOL</div><div style="font-size:9px;color:#374151">12:17:01</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">4KjH8gF2dS6aZ9xC3vB5nM1qW7eR4tY8uI</div></div><div class="aamt pos">+0.120 SOL</div><div style="font-size:9px;color:#374151">12:14:33</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(239,68,68,.2);color:#ef4444">↓</div><div class="adet"><div class="atyp">SELL</div><div class="atok">9WzN3xP8kL1mQ7rT4yU6oI2pA5sD8fG1hJ</div></div><div class="aamt neg">-0.040 SOL</div><div style="font-size:9px;color:#374151">12:12:10</div></div>
+<div class="activity"><div class="aic" style="width:28px;height:28px;border-radius:3px;display:flex;align-items:center;justify-content:center;font-size:11px;background:rgba(0,212,170,.2);color:#00d4aa">↑</div><div class="adet"><div class="atyp">BUY</div><div class="atok">7GcV5uM5fJ6vXhK3wYqZtN9pL2mR8sV4nB</div></div><div class="aamt pos">+0.050 SOL</div><div style="font-size:9px;color:#374151">12:12:10</div></div>
+</div></div></div></div></div>
+<script>
+const tradeBody=document.getElementById('tradeBody');
+let ws;
+function connect(){
+ const proto=location.protocol==='https:'?'wss:':'ws:';
+ ws=new WebSocket(`${proto}//${location.host}/ws`);
+ ws.onopen=()=>{console.log('WS connected')};
+ ws.onmessage=e=>{const d=JSON.parse(e.data);if(d.type==='trade_update')addTrade(d.payload);else if(d.type==='state')renderTrades(d.payload.trades)};
+ ws.onclose=()=>setTimeout(connect,3000);
+}
+function renderTrades(trades){
+ tradeBody.innerHTML=trades.map(t=>`<tr><td>${t.time}</td><td><span class="tag ${t.type.toLowerCase()}">${t.type}</span></td><td style="color:#5a6a85">${t.token}</td><td class="amt ${t.type.toLowerCase()}">${(t.amount/1e9).toFixed(3)} SOL</td><td style="color:#5a6a85">${t.price||'---'}</td><td><span class="badge ${t.status.toLowerCase()}">${t.status}</span></td><td style="color:#374151">${t.signature.slice(0,16)}...</td></tr>`).join('');
+}
+function addTrade(t){
+ const empty=tradeBody.querySelector('td[colspan]');
+ if(empty)empty.closest('tr').remove();
+ const r=document.createElement('tr');
+ r.innerHTML=`<td>${t.time}</td><td><span class="tag ${t.type.toLowerCase()}">${t.type}</span></td><td style="color:#5a6a85">${t.token}</td><td class="amt ${t.type.toLowerCase()}">${(t.amount/1e9).toFixed(3)} SOL</td><td style="color:#5a6a85">${t.price||'---'}</td><td><span class="badge ${t.status.toLowerCase()}">${t.status}</span></td><td style="color:#374151">${t.signature.slice(0,16)}...</td>`;
+ tradeBody.prepend(r);
+ while(tradeBody.children.length>50)tradeBody.removeChild(tradeBody.lastChild);
+}
+connect();
+</script>
+</body></html>
